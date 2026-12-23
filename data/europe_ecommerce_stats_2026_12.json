@@ -1,0 +1,648 @@
+{
+  "source": "EuroStoreIndex (https://eurostoreindex.com)",
+  "publisher": "VelaGrid Labs (https://velagridlabs.com)",
+  "license": "CC BY 4.0 (aggregate statistics only)",
+  "snapshot_month": "December 2026",
+  "totals": {
+    "gold_plus_stores": 448408,
+    "platinum_stores": 256233,
+    "countries_covered": 30
+  },
+  "field_coverage_gold_plus_pct": {
+    "payments": 77.7555,
+    "shipping": 24.8142,
+    "ad_pixels": 36.077,
+    "legal_or_tax": 44.982,
+    "email": 64.1581,
+    "phone": 39.2201,
+    "social": 71.3625,
+    "prices": 51.9195,
+    "apps": 67.1908
+  },
+  "per_country": {
+    "UK": {
+      "eu_all": 77909,
+      "gold_plus": 73973,
+      "platinum": 38556
+    },
+    "DE": {
+      "eu_all": 73604,
+      "gold_plus": 68986,
+      "platinum": 45300
+    },
+    "FR": {
+      "eu_all": 80477,
+      "gold_plus": 64840,
+      "platinum": 33865
+    },
+    "ES": {
+      "eu_all": 48374,
+      "gold_plus": 38041,
+      "platinum": 19861
+    },
+    "IT": {
+      "eu_all": 42401,
+      "gold_plus": 37722,
+      "platinum": 23304
+    },
+    "PL": {
+      "eu_all": 33858,
+      "gold_plus": 31768,
+      "platinum": 22518
+    },
+    "NL": {
+      "eu_all": 28258,
+      "gold_plus": 25127,
+      "platinum": 17304
+    },
+    "SE": {
+      "eu_all": 15981,
+      "gold_plus": 14770,
+      "platinum": 8840
+    },
+    "CH": {
+      "eu_all": 14235,
+      "gold_plus": 13465,
+      "platinum": 8201
+    },
+    "DK": {
+      "eu_all": 11121,
+      "gold_plus": 10435,
+      "platinum": 7166
+    },
+    "BE": {
+      "eu_all": 9931,
+      "gold_plus": 9158,
+      "platinum": 5052
+    },
+    "AT": {
+      "eu_all": 9423,
+      "gold_plus": 9091,
+      "platinum": 5440
+    },
+    "GR": {
+      "eu_all": 8322,
+      "gold_plus": 6553,
+      "platinum": 2299
+    },
+    "PT": {
+      "eu_all": 7116,
+      "gold_plus": 5924,
+      "platinum": 2904
+    },
+    "CZ": {
+      "eu_all": 6665,
+      "gold_plus": 5802,
+      "platinum": 2488
+    },
+    "NO": {
+      "eu_all": 6254,
+      "gold_plus": 5344,
+      "platinum": 1838
+    },
+    "RO": {
+      "eu_all": 6321,
+      "gold_plus": 5261,
+      "platinum": 1577
+    },
+    "IE": {
+      "eu_all": 4258,
+      "gold_plus": 3949,
+      "platinum": 2030
+    },
+    "BG": {
+      "eu_all": 4425,
+      "gold_plus": 2851,
+      "platinum": 894
+    },
+    "FI": {
+      "eu_all": 3409,
+      "gold_plus": 2804,
+      "platinum": 1422
+    },
+    "SK": {
+      "eu_all": 3743,
+      "gold_plus": 2734,
+      "platinum": 989
+    },
+    "LT": {
+      "eu_all": 2888,
+      "gold_plus": 2359,
+      "platinum": 1219
+    },
+    "HU": {
+      "eu_all": 2284,
+      "gold_plus": 1986,
+      "platinum": 746
+    },
+    "SI": {
+      "eu_all": 1769,
+      "gold_plus": 1391,
+      "platinum": 608
+    },
+    "EE": {
+      "eu_all": 1612,
+      "gold_plus": 1331,
+      "platinum": 530
+    },
+    "LV": {
+      "eu_all": 1567,
+      "gold_plus": 1253,
+      "platinum": 613
+    },
+    "HR": {
+      "eu_all": 1226,
+      "gold_plus": 857,
+      "platinum": 348
+    },
+    "LU": {
+      "eu_all": 290,
+      "gold_plus": 262,
+      "platinum": 120
+    },
+    "CY": {
+      "eu_all": 241,
+      "gold_plus": 212,
+      "platinum": 105
+    },
+    "MT": {
+      "eu_all": 182,
+      "gold_plus": 159,
+      "platinum": 96
+    },
+    "EU_OTHER": {
+      "eu_all": 24606,
+      "gold_plus": 0,
+      "platinum": 0
+    }
+  },
+  "per_platform": {
+    "Shopify": {
+      "eu_all": 232912,
+      "gold_plus": 194608,
+      "platinum": 129305
+    },
+    "WooCommerce": {
+      "eu_all": 211619,
+      "gold_plus": 178576,
+      "platinum": 81105
+    },
+    "PrestaShop": {
+      "eu_all": 41005,
+      "gold_plus": 34212,
+      "platinum": 22096
+    },
+    "Custom/Other": {
+      "eu_all": 20882,
+      "gold_plus": 17293,
+      "platinum": 11839
+    },
+    "OpenCart": {
+      "eu_all": 7606,
+      "gold_plus": 6398,
+      "platinum": 2467
+    },
+    "Shopware": {
+      "eu_all": 4726,
+      "gold_plus": 4516,
+      "platinum": 1902
+    },
+    "Magento": {
+      "eu_all": 4265,
+      "gold_plus": 3994,
+      "platinum": 1868
+    },
+    "Shoper": {
+      "eu_all": 3464,
+      "gold_plus": 3290,
+      "platinum": 2722
+    },
+    "IdoSell": {
+      "eu_all": 1671,
+      "gold_plus": 1557,
+      "platinum": 1011
+    },
+    "Lightspeed": {
+      "eu_all": 1763,
+      "gold_plus": 1530,
+      "platinum": 924
+    },
+    "Ecwid": {
+      "eu_all": 1303,
+      "gold_plus": 1111,
+      "platinum": 496
+    },
+    "JTL-Shop": {
+      "eu_all": 466,
+      "gold_plus": 443,
+      "platinum": 189
+    },
+    "Wix Stores": {
+      "eu_all": 557,
+      "gold_plus": 425,
+      "platinum": 48
+    },
+    "BigCommerce": {
+      "eu_all": 264,
+      "gold_plus": 225,
+      "platinum": 132
+    },
+    "OXID eSales": {
+      "eu_all": 171,
+      "gold_plus": 160,
+      "platinum": 106
+    },
+    "Jumpseller": {
+      "eu_all": 40,
+      "gold_plus": 39,
+      "platinum": 11
+    },
+    "Gambio": {
+      "eu_all": 25,
+      "gold_plus": 22,
+      "platinum": 9
+    },
+    "VTEX": {
+      "eu_all": 10,
+      "gold_plus": 8,
+      "platinum": 3
+    },
+    "TiendaNube": {
+      "eu_all": 1,
+      "gold_plus": 1,
+      "platinum": 0
+    }
+  },
+  "top_payments": [
+    {
+      "value": "PayPal",
+      "gold_plus": 243088
+    },
+    {
+      "value": "Apple Pay",
+      "gold_plus": 188063
+    },
+    {
+      "value": "Google Pay",
+      "gold_plus": 46056
+    },
+    {
+      "value": "Klarna",
+      "gold_plus": 44897
+    },
+    {
+      "value": "Sofort/Giropay/Wero",
+      "gold_plus": 32069
+    },
+    {
+      "value": "Stripe",
+      "gold_plus": 30068
+    },
+    {
+      "value": "Shop Pay",
+      "gold_plus": 27450
+    },
+    {
+      "value": "Bancontact",
+      "gold_plus": 13088
+    },
+    {
+      "value": "Oney",
+      "gold_plus": 11720
+    },
+    {
+      "value": "Przelewy24",
+      "gold_plus": 10444
+    },
+    {
+      "value": "iDEAL",
+      "gold_plus": 9849
+    },
+    {
+      "value": "Redsys",
+      "gold_plus": 9557
+    },
+    {
+      "value": "Amazon Pay",
+      "gold_plus": 8929
+    },
+    {
+      "value": "PayU",
+      "gold_plus": 6945
+    },
+    {
+      "value": "BLIK",
+      "gold_plus": 6905
+    },
+    {
+      "value": "MobilePay",
+      "gold_plus": 6781
+    },
+    {
+      "value": "Bizum",
+      "gold_plus": 5657
+    },
+    {
+      "value": "Mollie",
+      "gold_plus": 4852
+    },
+    {
+      "value": "TWINT",
+      "gold_plus": 4278
+    },
+    {
+      "value": "Satispay",
+      "gold_plus": 3907
+    },
+    {
+      "value": "Riverty/AfterPay",
+      "gold_plus": 3467
+    },
+    {
+      "value": "MB WAY",
+      "gold_plus": 3381
+    },
+    {
+      "value": "Vipps",
+      "gold_plus": 3204
+    },
+    {
+      "value": "Multibanco",
+      "gold_plus": 3125
+    },
+    {
+      "value": "Scalapay",
+      "gold_plus": 2732
+    },
+    {
+      "value": "Swish",
+      "gold_plus": 2407
+    },
+    {
+      "value": "Tpay",
+      "gold_plus": 2018
+    },
+    {
+      "value": "Alma",
+      "gold_plus": 1375
+    },
+    {
+      "value": "SeQura",
+      "gold_plus": 1348
+    },
+    {
+      "value": "Adyen",
+      "gold_plus": 802
+    }
+  ],
+  "top_shipping": [
+    {
+      "value": "DHL",
+      "gold_plus": 35832
+    },
+    {
+      "value": "DPD",
+      "gold_plus": 20978
+    },
+    {
+      "value": "Colissimo",
+      "gold_plus": 13874
+    },
+    {
+      "value": "InPost",
+      "gold_plus": 13250
+    },
+    {
+      "value": "Royal Mail",
+      "gold_plus": 11114
+    },
+    {
+      "value": "UPS",
+      "gold_plus": 7773
+    },
+    {
+      "value": "FedEx",
+      "gold_plus": 6972
+    },
+    {
+      "value": "Correos",
+      "gold_plus": 6967
+    },
+    {
+      "value": "Mondial Relay",
+      "gold_plus": 6097
+    },
+    {
+      "value": "PostNL",
+      "gold_plus": 5177
+    },
+    {
+      "value": "GLS",
+      "gold_plus": 4188
+    },
+    {
+      "value": "PostNord",
+      "gold_plus": 3657
+    },
+    {
+      "value": "Poste Italiane/BRT/SDA",
+      "gold_plus": 2271
+    },
+    {
+      "value": "bpost",
+      "gold_plus": 2120
+    },
+    {
+      "value": "Sendcloud",
+      "gold_plus": 2073
+    },
+    {
+      "value": "Bring/Posten",
+      "gold_plus": 2005
+    },
+    {
+      "value": "Zásilkovna/Packeta",
+      "gold_plus": 1440
+    },
+    {
+      "value": "Swiss Post",
+      "gold_plus": 1338
+    },
+    {
+      "value": "Packlink",
+      "gold_plus": 1015
+    },
+    {
+      "value": "SEUR",
+      "gold_plus": 906
+    },
+    {
+      "value": "MRW",
+      "gold_plus": 882
+    },
+    {
+      "value": "Österreichische Post",
+      "gold_plus": 701
+    },
+    {
+      "value": "Hermes",
+      "gold_plus": 635
+    },
+    {
+      "value": "NACEX",
+      "gold_plus": 545
+    },
+    {
+      "value": "CTT",
+      "gold_plus": 411
+    }
+  ],
+  "top_pixels": [
+    {
+      "value": "Google Ads",
+      "gold_plus": 118536
+    },
+    {
+      "value": "Meta Pixel",
+      "gold_plus": 51931
+    },
+    {
+      "value": "Microsoft Ads",
+      "gold_plus": 7397
+    },
+    {
+      "value": "TikTok Pixel",
+      "gold_plus": 5470
+    },
+    {
+      "value": "Pinterest Tag",
+      "gold_plus": 2959
+    },
+    {
+      "value": "LinkedIn Insight",
+      "gold_plus": 1065
+    },
+    {
+      "value": "Snap Pixel",
+      "gold_plus": 521
+    },
+    {
+      "value": "Criteo",
+      "gold_plus": 457
+    }
+  ],
+  "top_marketing": [
+    {
+      "value": "GA4/GTM",
+      "gold_plus": 139068
+    },
+    {
+      "value": "Judge.me",
+      "gold_plus": 58799
+    },
+    {
+      "value": "Klaviyo",
+      "gold_plus": 48355
+    },
+    {
+      "value": "Mailchimp",
+      "gold_plus": 44419
+    },
+    {
+      "value": "Clarity",
+      "gold_plus": 28303
+    },
+    {
+      "value": "Trustpilot",
+      "gold_plus": 23814
+    },
+    {
+      "value": "Brevo",
+      "gold_plus": 10444
+    },
+    {
+      "value": "Hotjar",
+      "gold_plus": 9566
+    },
+    {
+      "value": "Omnisend",
+      "gold_plus": 8572
+    },
+    {
+      "value": "Trusted Shops",
+      "gold_plus": 8074
+    },
+    {
+      "value": "Yotpo",
+      "gold_plus": 3679
+    },
+    {
+      "value": "Doofinder",
+      "gold_plus": 3612
+    },
+    {
+      "value": "Tidio",
+      "gold_plus": 3451
+    },
+    {
+      "value": "Kiyoh/WebwinkelKeur",
+      "gold_plus": 3365
+    },
+    {
+      "value": "Gorgias",
+      "gold_plus": 2883
+    },
+    {
+      "value": "Zendesk",
+      "gold_plus": 1430
+    },
+    {
+      "value": "HubSpot",
+      "gold_plus": 1280
+    },
+    {
+      "value": "ActiveCampaign",
+      "gold_plus": 1138
+    },
+    {
+      "value": "Crisp",
+      "gold_plus": 1076
+    },
+    {
+      "value": "Opiniones Verificadas",
+      "gold_plus": 639
+    },
+    {
+      "value": "LiveChat",
+      "gold_plus": 627
+    },
+    {
+      "value": "Connectif",
+      "gold_plus": 470
+    },
+    {
+      "value": "Intercom",
+      "gold_plus": 352
+    },
+    {
+      "value": "Ekomi",
+      "gold_plus": 337
+    },
+    {
+      "value": "Oct8ne",
+      "gold_plus": 160
+    },
+    {
+      "value": "Confianza Online",
+      "gold_plus": 84
+    },
+    {
+      "value": "Channable",
+      "gold_plus": 3
+    },
+    {
+      "value": "Lengow",
+      "gold_plus": 1
+    }
+  ]
+}

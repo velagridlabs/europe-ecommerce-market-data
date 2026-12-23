@@ -1,0 +1,31 @@
+payment_method,gold_plus_stores,penetration_pct
+PayPal,243088,54.21
+Apple Pay,188063,41.94
+Google Pay,46056,10.27
+Klarna,44897,10.01
+Sofort/Giropay/Wero,32069,7.15
+Stripe,30068,6.71
+Shop Pay,27450,6.12
+Bancontact,13088,2.92
+Oney,11720,2.61
+Przelewy24,10444,2.33
+iDEAL,9849,2.2
+Redsys,9557,2.13
+Amazon Pay,8929,1.99
+PayU,6945,1.55
+BLIK,6905,1.54
+MobilePay,6781,1.51
+Bizum,5657,1.26
+Mollie,4852,1.08
+TWINT,4278,0.95
+Satispay,3907,0.87
+Riverty/AfterPay,3467,0.77
+MB WAY,3381,0.75
+Vipps,3204,0.71
+Multibanco,3125,0.7
+Scalapay,2732,0.61
+Swish,2407,0.54
+Tpay,2018,0.45
+Alma,1375,0.31
+SeQura,1348,0.3
+Adyen,802,0.18
