@@ -2,9 +2,22 @@
 
 Open aggregate statistics (**CC BY 4.0**) from **[EuroStoreIndex](https://eurostoreindex.com)** by **[VelaGrid Labs](https://velagridlabs.com)** covering **448,408 verified GOLD+ European online retail stores** (including **256,233 PLATINUM** stores) across **30 European countries**.
 
-- **Full Benchmark Report (2026):** https://eurostoreindex.com/insights/europe-2026
+## Full Live Ecosystem (Zero-Auth Tools & Open Reports)
+
+- **Flagship Pan-European Study (2026):** https://eurostoreindex.com/insights/europe-2026
+- **5 Native Regional Reports (CC BY 4.0 + Embed Widgets):**
+  - 🇪🇸 **Spain (ES):** https://eurostoreindex.com/insights/es-2026
+  - 🇫🇷 **France (FR):** https://eurostoreindex.com/insights/fr-2026
+  - 🇩🇪 **DACH (DE / AT / CH):** https://eurostoreindex.com/insights/de-2026
+  - 🇵🇱 **Poland (PL):** https://eurostoreindex.com/insights/pl-2026
+  - 🇮🇹 **Italy (IT):** https://eurostoreindex.com/insights/it-2026
+- **8 Revenue-Leak Intent Playbooks (Live Counts + Free 25-Row CSVs):** https://eurostoreindex.com/playbooks
+- **EU Store Stack Grader (`A+–D` Score + Embeddable SVG Badges):** https://eurostoreindex.com/grade
 - **Interactive European TAM & ROI Calculator:** https://eurostoreindex.com/tam
 - **Interactive Explorer & Free 25-Row CSV Samples:** https://eurostoreindex.com/explorer
+- **Chrome & Firefox Extension (`EuroStoreIndex X-Ray`, MV3):** https://github.com/velagridlabs/eurostoreindex-xray
+- **n8n Community Node, 3 Workflow Templates & Claybook:** https://github.com/velagridlabs/n8n-nodes-eurostoreindex
+- **Integrations Hub & 35% Partner Program (Clay, n8n, X-Ray, MCP):** https://eurostoreindex.com/integrations
 - **Live JSON Stats API (no key, CORS enabled):** https://eurostoreindex.com/api/stats.json
 - **Public MCP Server (Streamable HTTP, no auth):** `https://eurostoreindex.com/mcp` ([Docs](https://eurostoreindex.com/developers) · Official MCP Registry: `com.eurostoreindex/mcp` · [Glama](https://glama.ai/mcp/connectors/com.eurostoreindex/mcp) · [A2A Agent Card](https://eurostoreindex.com/.well-known/agent-card.json))
 
@@ -14,7 +27,7 @@ Open aggregate statistics (**CC BY 4.0**) from **[EuroStoreIndex](https://eurost
 
 - **56.6% of European e-commerce is Non-Shopify** (253,800 stores): WooCommerce (39.8%), PrestaShop (7.6%), Custom/Other (3.9%), OpenCart (1.4%), Shopware (1.0%), Magento (0.9%), and Shoper (0.7%) dominate continental Europe, while Shopify (43.4%) leads primarily in the UK (74.7%).
 - **Local payment methods define regional conversion:** Redsys in Spain (24.8%), iDEAL in the Netherlands, BLIK & Przelewy24 in Poland, TWINT in Switzerland, Vipps in Norway (47.0%), MobilePay in Denmark (30.3%), Bancontact in Belgium (39.9%), and Satispay in Italy.
-- **94.9% of Spanish Redsys stores show no detected BNPL provider** (Klarna / SeQura / Scalapay / Alma / Clearpay / Aplazame), and **Klaviyo penetration is 16x lower** on WooCommerce (1.4%) and PrestaShop (1.8%) than on Shopify (22.9%).
+- **High-signal European revenue leaks:** **102,083** European stores run paid ad pixels without a detected ESP, **19,434** high-ticket EUR stores (`median_price >= €200`) show zero detected BNPL (**94.9%** of Spanish Redsys stores have no BNPL), **40,947** European stores actively sell or support via WhatsApp, and **Klaviyo penetration is 16x lower** on WooCommerce (1.4%) and PrestaShop (1.8%) than on Shopify (22.9%).
 
 See [`METHODOLOGY.md`](./METHODOLOGY.md) for data definitions and [`examples/query_stats.py`](./examples/query_stats.py) for a zero-dependency Python quickstart.
 
@@ -81,24 +94,42 @@ See [`METHODOLOGY.md`](./METHODOLOGY.md) for data definitions and [`examples/que
 - [`data/payments.csv`](./data/payments.csv) — Payment gateway & BNPL adoption counts
 - [`data/shipping.csv`](./data/shipping.csv) — European carrier adoption counts
 
-## Connect via MCP (Claude, Cursor, ChatGPT)
+## Connect via Clay, n8n, Browser Extension, or MCP
 
+### 1. Clay HTTP API Enrichment (Zero API Key)
+```text
+GET https://eurostoreindex.com/api/grade?domain={{domain}}
+```
+Returns storefront score (`0–100`), letter grade (`A+`–`D`), local payment rails, detected revenue gaps, and a 3-line cold pitch snippet. Full 60-second Claybook in [`velagridlabs/n8n-nodes-eurostoreindex`](https://github.com/velagridlabs/n8n-nodes-eurostoreindex/blob/main/templates/CLAY_HTTP_ENRICHMENT_GUIDE.md).
+
+### 2. n8n Community Node + 3 Workflow Templates
+```bash
+npm install github:velagridlabs/n8n-nodes-eurostoreindex
+```
+Includes 5 zero-auth operations (`lookup`, `grade`, `count`, `preview`, `stats`) and 3 ready-to-import workflow JSONs.
+
+### 3. Chrome & Firefox Extension (`EuroStoreIndex X-Ray`)
+Inspect any European store's stack, grade, and revenue gaps in one click from your toolbar: [`velagridlabs/eurostoreindex-xray`](https://github.com/velagridlabs/eurostoreindex-xray).
+
+### 4. Official MCP Server (Claude, Cursor, ChatGPT)
 ```json
 {
   "mcpServers": {
     "eurostoreindex": {
+      "type": "http",
       "url": "https://eurostoreindex.com/mcp"
     }
   }
 }
 ```
 
-## Full Store-Level CSV Exports (GDPR Corporate-Only)
+## Full Store-Level CSV Exports & Partner Program
 
-Need the store-level list (domains, corporate role emails, registered legal entities, VAT/tax IDs, payment gateways, shipping carriers, ad pixels, and price ranges)?
+Need the store-level list (domains, GDPR corporate role emails, registered legal entities, VAT/tax IDs, payment gateways, shipping carriers, ad pixels, and price ranges)?
 
 - Browse live counts & download a free 25-row sample CSV at **[eurostoreindex.com/explorer](https://eurostoreindex.com/explorer)**
 - One-time segment exports from **EUR 49** or **Full Europe (448,408 stores) for EUR 249** — zero subscription.
+- **GTM Engineers & Creators (35% Revenue Share):** Get a free review copy, 15% audience discount code, and ~EUR 87 per Full Europe referral at **[eurostoreindex.com/integrations](https://eurostoreindex.com/integrations)**.
 - Popular segments: [PrestaShop Spain](https://eurostoreindex.com/datasets/prestashop-spain) · [Redsys Spain](https://eurostoreindex.com/payments/redsys-spain) · [WooCommerce France](https://eurostoreindex.com/datasets/woocommerce-france) · [Shopware Germany](https://eurostoreindex.com/datasets/shopware-germany) · [iDEAL Netherlands](https://eurostoreindex.com/payments/ideal-netherlands) · [BLIK Poland](https://eurostoreindex.com/payments/blik-poland)
 
 ## License & Attribution
