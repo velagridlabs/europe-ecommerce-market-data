@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290">
+  <rect width="760" height="290" rx="12" fill="#ffffff" stroke="#dce2ec"/>
+  <text x="24" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0b1220">European E-Commerce Platform Mix (448,408 GOLD+ Stores, Dec 2026)</text>
+  <text x="24" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#46536a">56.6% of European online stores run Non-Shopify stacks · Source: EuroStoreIndex (CC BY 4.0)</text>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#0b1220">
+    <text x="150" y="92" text-anchor="end">Shopify</text>
+    <rect x="160" y="77" width="434" height="22" rx="4" fill="#1f4bff"/>
+    <text x="604" y="92" font-weight="500" fill="#46536a">194,608 (43.4%)</text>
+
+    <text x="150" y="124" text-anchor="end">WooCommerce</text>
+    <rect x="160" y="109" width="398" height="22" rx="4" fill="#7c3aed"/>
+    <text x="568" y="124" font-weight="500" fill="#46536a">178,576 (39.8%)</text>
+
+    <text x="150" y="156" text-anchor="end">PrestaShop</text>
+    <rect x="160" y="141" width="76" height="22" rx="4" fill="#059669"/>
+    <text x="246" y="156" font-weight="500" fill="#46536a">34,212 (7.6%)</text>
+
+    <text x="150" y="188" text-anchor="end">Custom / Other</text>
+    <rect x="160" y="173" width="39" height="22" rx="4" fill="#64748b"/>
+    <text x="209" y="188" font-weight="500" fill="#46536a">17,293 (3.9%)</text>
+
+    <text x="150" y="220" text-anchor="end">OpenCart / Shopware</text>
+    <rect x="160" y="205" width="24" height="22" rx="4" fill="#0ea5e9"/>
+    <text x="194" y="220" font-weight="500" fill="#46536a">10,914 (2.4%)</text>
+
+    <text x="150" y="252" text-anchor="end">Magento / Shoper / Others</text>
+    <rect x="160" y="237" width="29" height="22" rx="4" fill="#94a3b8"/>
+    <text x="199" y="252" font-weight="500" fill="#46536a">12,805 (2.9%)</text>
+  </g>
+</svg>

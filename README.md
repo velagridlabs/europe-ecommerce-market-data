@@ -2,15 +2,21 @@
 
 Open aggregate statistics (**CC BY 4.0**) from **[EuroStoreIndex](https://eurostoreindex.com)** by **[VelaGrid Labs](https://velagridlabs.com)** covering **448,408 verified GOLD+ European online retail stores** (including **256,233 PLATINUM** stores) across **30 European countries**.
 
+- **Full Benchmark Report (2026):** https://eurostoreindex.com/insights/europe-2026
+- **Interactive European TAM & ROI Calculator:** https://eurostoreindex.com/tam
 - **Interactive Explorer & Free 25-Row CSV Samples:** https://eurostoreindex.com/explorer
-- **Live JSON Stats API:** https://eurostoreindex.com/api/stats.json
-- **Public MCP Server (Streamable HTTP, no auth):** `https://eurostoreindex.com/mcp` ([Docs](https://eurostoreindex.com/developers) · Official MCP Registry: `com.eurostoreindex/mcp`)
+- **Live JSON Stats API (no key, CORS enabled):** https://eurostoreindex.com/api/stats.json
+- **Public MCP Server (Streamable HTTP, no auth):** `https://eurostoreindex.com/mcp` ([Docs](https://eurostoreindex.com/developers) · Official MCP Registry: `com.eurostoreindex/mcp` · [Glama](https://glama.ai/mcp/connectors/com.eurostoreindex/mcp) · [A2A Agent Card](https://eurostoreindex.com/.well-known/agent-card.json))
+
+![European E-Commerce Platform Mix 2026](./charts/platform_share_eu2026.svg)
 
 ## Key Findings (December 2026 Snapshot)
 
 - **56.6% of European e-commerce is Non-Shopify** (253,800 stores): WooCommerce (39.8%), PrestaShop (7.6%), Custom/Other (3.9%), OpenCart (1.4%), Shopware (1.0%), Magento (0.9%), and Shoper (0.7%) dominate continental Europe, while Shopify (43.4%) leads primarily in the UK (74.7%).
 - **Local payment methods define regional conversion:** Redsys in Spain (24.8%), iDEAL in the Netherlands, BLIK & Przelewy24 in Poland, TWINT in Switzerland, Vipps in Norway (47.0%), MobilePay in Denmark (30.3%), Bancontact in Belgium (39.9%), and Satispay in Italy.
-- **95.8% of Spanish Redsys stores show no BNPL provider** (Klarna / SeQura / Scalapay / Alma), and **Klaviyo penetration is 16x lower** on WooCommerce (1.4%) and PrestaShop (1.8%) than on Shopify (22.9%).
+- **94.9% of Spanish Redsys stores show no detected BNPL provider** (Klarna / SeQura / Scalapay / Alma / Clearpay / Aplazame), and **Klaviyo penetration is 16x lower** on WooCommerce (1.4%) and PrestaShop (1.8%) than on Shopify (22.9%).
+
+See [`METHODOLOGY.md`](./METHODOLOGY.md) for data definitions and [`examples/query_stats.py`](./examples/query_stats.py) for a zero-dependency Python quickstart.
 
 ## Platform Market Share (30 European Countries)
 
